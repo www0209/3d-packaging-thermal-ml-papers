@@ -1,8 +1,8 @@
 # 3.5D 封装热仿真与机器学习文献
 
-全库去重后共 110 篇，已收录 57 份 PDF。可从[封装热管理专题文献表](THERMAL-PAPERS.md)查找热预测与布局、GPU–HBM 冷却、物理验证、运行时管理和数值求解文献。下表保留首批 28 篇的检索入口。
+全库去重后共 118 篇，已收录 62 份 PDF。可从[封装热管理专题文献表](THERMAL-PAPERS.md)查找热预测与布局、GPU–HBM 冷却、物理验证、运行时管理和数值求解文献。下表保留首批 28 篇的检索入口。
 
-[逐篇作者、来源与转载许可](SOURCES.md) · [下载完整仓库](https://github.com/www0209/3d-packaging-thermal-ml-papers/archive/refs/heads/main.zip)
+[可加能量与变分热模型](THERMAL-PAPERS.md#可加能量与变分热模型) · [逐篇作者、来源与转载许可](SOURCES.md) · [下载完整仓库](https://github.com/www0209/3d-packaging-thermal-ml-papers/archive/refs/heads/main.zip)
 
 ## 封装热分析
 
