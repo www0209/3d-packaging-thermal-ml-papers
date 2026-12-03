@@ -1,5 +1,7 @@
 # 论文来源与许可
 
+[封装热管理专题收录的论文、全文来源与逐篇许可](THERMAL-PAPERS.md)
+
 下列署名对应各自来源版本。仓库内的 PDF 按原样保存，各篇适用其列出的许可。许可中的非商业和禁止演绎条款按篇适用。
 
 ## COOL
@@ -44,9 +46,7 @@ GL-MTM: A Fast Global-Local Modal Transfer-Matrix Method for Thermal Analysis of
 
 作者：Yubiao Liu；Jinyi Hu；Pengju Zhang；Kuoyuan Jia；Quan Chen；Jianhua Zhang；Liang Chen
 
-发表记录：[ ICCAD 2026 ](https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=69)。
-
-已在会议官方日程第 69 页核对题名及作者，尚未找到公开正文。
+[ICCAD 2026](https://doi.org/10.1145/3831252.3833987) · [会议版 PDF](papers/GL-MTM.pdf) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)。许可标在原文首页。
 
 ## GAIA
 

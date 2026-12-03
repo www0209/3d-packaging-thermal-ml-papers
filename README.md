@@ -1,6 +1,6 @@
 # 3.5D 封装热仿真与机器学习文献
 
-共收录 28 篇，覆盖封装温度场预测、神经算子、边界编码和多重网格求解。仓库内可直接阅读 18 篇 PDF。表内列出会议或预印本状态，正文一栏注明所用版本。
+全库去重后共 110 篇，已收录 57 份 PDF。可从[封装热管理专题文献表](THERMAL-PAPERS.md)查找热预测与布局、GPU–HBM 冷却、物理验证、运行时管理和数值求解文献。下表保留首批 28 篇的检索入口。
 
 [逐篇作者、来源与转载许可](SOURCES.md) · [下载完整仓库](https://github.com/www0209/3d-packaging-thermal-ml-papers/archive/refs/heads/main.zip)
 
@@ -11,7 +11,7 @@
 | COOL | COOL: A Cooling-Aware Point Transformer Framework for Thermal Prediction in Advanced 3D/3.5D IC Packaging | [DAC 2026](https://doi.org/10.1145/3770743.3804229) | [arXiv 预印本 PDF](papers/COOL.pdf) |
 | DeepOHeat | DeepOHeat: Operator Learning-based Ultra-fast Thermal Simulation in 3D-IC Design | [DAC 2023](https://alvin-zyl.github.io/deepoheat/) | [arXiv 预印本 PDF](papers/DeepOHeat.pdf) |
 | DeepOHeat-v2 | DeepOHeat-v2: Self-Improving Operator Learning for Fast and Trustworthy Thermal Optimization in 3D-IC Design | [2026 预印本](https://arxiv.org/abs/2608.16080) | [arXiv 预印本 PDF](papers/DeepOHeat-v2.pdf) |
-| GL-MTM | GL-MTM: A Fast Global-Local Modal Transfer-Matrix Method for Thermal Analysis of Chiplet-Based Systems | [ICCAD 2026](https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=69) | 尚未找到公开正文 |
+| GL-MTM | GL-MTM: A Fast Global-Local Modal Transfer-Matrix Method for Thermal Analysis of Chiplet-Based Systems | [ICCAD 2026](https://doi.org/10.1145/3831252.3833987) | [会议版 PDF](papers/GL-MTM.pdf) |
 
 ## 几何、边界与求解
 
