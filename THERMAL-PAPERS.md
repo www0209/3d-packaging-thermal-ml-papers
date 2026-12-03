@@ -1,6 +1,6 @@
 # 封装热管理专题文献
 
-本表去重后列出 95 篇。47 篇可在仓库直接阅读，其余条目提供作者、出版商或会议入口。论文作者和版权声明随原版 PDF 保留，文件均未修改。
+本表去重后列出 95 篇。48 篇可在仓库直接阅读，其余条目提供作者、出版商或会议入口。论文作者和版权声明随原版 PDF 保留，文件均未修改。
 
 [GL-MTM 全文](papers/GL-MTM.pdf) · [TEMPO 全文](papers/TEMPO.pdf) · [PPC 全文](papers/PPC.pdf) · [#197 会议日程（第 93 页）](https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v18.pdf#page=93)
 
@@ -134,13 +134,13 @@
 
 | 对应方法 | 论文 | 正文 | 发表记录与所收版本 |
 | --- | --- | --- | --- |
-| 可加势能 | Alexandru Oarga、Yilun Du，*Generalizable Physics Simulation through Compositional Energy Minimization* | [OpenReview 会议版 PDF](https://openreview.net/pdf?id=JjtvTbTp56) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/153653)。[会议稿](https://openreview.net/forum?id=JjtvTbTp56)标为 CC BY 4.0，下载端返回 403。 |
+| 可加势能 | Alexandru Oarga、Yilun Du，*Generalizable Physics Simulation through Compositional Energy Minimization* | [仓库 PDF](papers/Generalizable-Physics-Simulation.pdf) · [OpenReview 全文](https://openreview.net/pdf?id=JjtvTbTp56) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/153653)。[OpenReview 会议稿](https://openreview.net/forum?id=JjtvTbTp56)采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，仓库存放原样正文。 |
 | 组合逆向设计 | Tailin Wu、Takashi Maruyama、Long Wei、Tao Zhang、Yilun Du、Gianluca Iaccarino、Jure Leskovec，*Compositional Generative Inverse Design* | [仓库 PDF](papers/Compositional-Generative-Inverse-Design.pdf) | [ICLR 2024](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7f8b8bc8ebac661c442c4dafd5d98c08-Abstract-Conference.html)。收录 [arXiv 版本](https://arxiv.org/abs/2401.13171)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。 |
 | D2 · 凸部件能量 | Brandon Amos、Lei Xu、J. Zico Kolter，*Input Convex Neural Networks* | [仓库 PDF](papers/Input-Convex-Neural-Networks.pdf) | [ICML 2017，PMLR 70，146–155](https://proceedings.mlr.press/v70/amos17b.html)。[PMLR 出版协议](https://proceedings.mlr.press/pmlr-license-agreement.html)授予 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。 |
 | D2 · 静态凝聚与装配 | D. B. P. Huynh、D. J. Knezevic、A. T. Patera，*A Static Condensation Reduced Basis Element Method: Approximation and a Posteriori Error Estimation* | [仓库 PDF](papers/Static-Condensation-Reduced-Basis.pdf) · [期刊版全文](https://www.numdam.org/item/10.1051/m2an/2012022.pdf) | [ESAIM: M2AN 47，213–251（2013）](https://doi.org/10.1051/m2an/2012022)。收录 [MIT 机构库作者稿](https://dspace.mit.edu/entities/publication/79ea07b9-171a-4cfa-a3c7-30523bb867f4)，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 |
 | D3 · 功率线性对照 | Liu 等，*GL-MTM: A Fast Global-Local Modal Transfer-Matrix Method for Thermal Analysis of Chiplet-Based Systems* | [仓库 PDF](papers/GL-MTM.pdf) | [ICCAD 2026](https://doi.org/10.1145/3831252.3833987) |
-| D4 · 数值均匀化 | Mehdi Elasmi、Felix Krumbiegel、Roland Maier，*Neural Numerical Homogenization Based on Deep Ritz Corrections* | [期刊版全文入口](https://doi.org/10.1016/j.jcp.2026.115604) · [arXiv 全文 PDF](https://arxiv.org/pdf/2411.14084) | *Journal of Computational Physics*，文章号 115604。[期刊版许可](https://api.crossref.org/works/10.1016/j.jcp.2026.115604)为 CC BY 4.0，此次未取得该版 PDF。[arXiv 版本](https://arxiv.org/abs/2411.14084)列为非独占分发许可。 |
-| D4 · 变分求解 | Weinan E、Bing Yu，*The Deep Ritz Method: A Deep Learning-Based Numerical Algorithm for Solving Variational Problems* | [arXiv 全文 PDF](https://arxiv.org/pdf/1710.00211) | [Communications in Mathematics and Statistics，2018](https://doi.org/10.1007/s40304-018-0127-z)。[预印本](https://arxiv.org/abs/1710.00211)列为 arXiv 非独占分发许可，尚未核实可公开转载的版本。 |
+| D4 · 数值均匀化 | Mehdi Elasmi、Felix Krumbiegel、Roland Maier，*Neural Numerical Homogenization Based on Deep Ritz Corrections* | [期刊版全文入口](https://doi.org/10.1016/j.jcp.2026.115604) · [arXiv v4 全文 PDF](https://arxiv.org/pdf/2411.14084v4) | *Journal of Computational Physics*，文章号 115604。[期刊版许可](https://api.crossref.org/works/10.1016/j.jcp.2026.115604)为 CC BY 4.0，此次未取得该版 PDF。[arXiv v4](https://arxiv.org/abs/2411.14084v4)列为非独占分发许可。 |
+| D4 · 变分求解 | Weinan E、Bing Yu，*The Deep Ritz Method: A Deep Learning-Based Numerical Algorithm for Solving Variational Problems* | [arXiv v1 全文 PDF](https://arxiv.org/pdf/1710.00211v1) | [Communications in Mathematics and Statistics，2018](https://doi.org/10.1007/s40304-018-0127-z)。[arXiv v1](https://arxiv.org/abs/1710.00211v1)列为 arXiv 非独占分发许可，尚未核实可公开转载的版本。 |
 | D4 · 学习式多重网格 | Fink 等，*RAPNet: Accelerating Algebraic Multigrid with Learned Sparse Corrections* | [仓库 PDF](papers/RAPNet.pdf) | [ICML 2026](https://proceedings.mlr.press/v306/fink26a.html) |
 | D5 · 热代理 | Liu 等，*DeepOHeat: Operator Learning-based Ultra-fast Thermal Simulation in 3D-IC Design* | [仓库 PDF](papers/DeepOHeat.pdf) | [DAC 2023 作者项目页](https://alvin-zyl.github.io/deepoheat/) |
 | D5 · 快速热仿真与优化 | Yu 等，*DeepOHeat-v1: Efficient Operator Learning for Fast and Trustworthy Thermal Simulation and Optimization in 3D-IC Design* | [仓库 PDF](papers/DeepOHeat-v1.pdf) | [IEEE TCPMT](https://doi.org/10.1109/TCPMT.2025.3619906) |
